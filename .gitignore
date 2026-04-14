@@ -1,0 +1,7 @@
+# Ignore build folders
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
